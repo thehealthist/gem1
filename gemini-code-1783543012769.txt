@@ -1,0 +1,6 @@
+├── index.html        (Landing Page)
+├── blog.html         (Blog Page)
+├── resources.html    (Resources Page)
+├── contact.html      (Contact Page)
+├── about.html        (Suggested: About / Manifesto Page)
+└── community.html    (Suggested: Community / Membership Page)
